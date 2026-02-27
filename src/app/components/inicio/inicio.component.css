@@ -1,0 +1,45 @@
+.main-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 25px;
+  padding: 20px;
+  background-color: #eeeeee;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Cuadro grande (Foto) */
+.photo-box {
+  border: 3px solid #000000;
+  background-color: #ffffff;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.photo-box img {
+  width: 85%;
+  height: auto;
+}
+
+/* Cuadro pequeño (Descripción) */
+.description-box {
+  border: 3px solid #000000;
+  background-color: #ffffff;
+  height: 80px;
+  padding: 8px;
+  overflow-y: auto; /* Por si el texto es largo */
+}
+
+.description-box p {
+  font-size: 11px;
+  margin: 0;
+  text-align: center;
+  line-height: 1.3;
+  font-family: Arial, sans-serif;
+}

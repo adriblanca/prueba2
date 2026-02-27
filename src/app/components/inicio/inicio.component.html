@@ -1,0 +1,13 @@
+<div class="main-container">
+  <div class="card" *ngFor="let poke of pokemonList">
+    
+    <div class="photo-box">
+      <img [src]="poke.imagen" alt="Pokemon Image">
+    </div>
+
+    <div class="description-box">
+      <p>{{ poke.descripcion }}</p>
+    </div>
+
+  </div>
+</div>
