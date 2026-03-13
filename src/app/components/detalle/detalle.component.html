@@ -1,0 +1,14 @@
+<div class="contenedor-detalle" *ngIf="pelicula">
+  <div class="cuadro-poster">
+    <img [src]="pelicula.img" [alt]="pelicula.titulo">
+  </div>
+
+  <div class="cuadro-info">
+    <h2>{{ pelicula.titulo }}</h2>
+    <p class="desc">{{ pelicula.desc }}</p>
+    
+    <button class="btn-guardar" (click)="procesarGuardado()">Ver (Guardar)</button>
+  </div>
+  
+  <button routerLink="/" class="btn-volver">Volver al Inicio</button>
+</div>

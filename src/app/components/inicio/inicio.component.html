@@ -1,0 +1,26 @@
+<div class="contenedor-principal">
+  
+  <div class="header-netflix">
+    <h1 class="logo">NETFLIX</h1>
+    <button routerLink="/favoritos" class="btn-favoritos">Mis Películas</button>
+  </div>
+
+  <div class="categoria-fila" *ngFor="let nombreCat of ['Acción', 'Terror', 'Comedia']">
+    <h2 class="titulo-seccion">{{ nombreCat }}</h2>
+    
+    <div class="grid-peliculas">
+      <div class="card" *ngFor="let peli of obtenerPelis(nombreCat)">
+        
+        <div class="cuadro-foto">
+          <img [src]="peli.img" [alt]="peli.titulo">
+        </div>
+
+        <div class="cuadro-accion">
+          <button [routerLink]="['/ver', peli.id]" class="btn-ver">Ver Detalle</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</div>

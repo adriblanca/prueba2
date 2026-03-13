@@ -1,0 +1,83 @@
+.contenedor-principal {
+  background-color: #141414;
+  min-height: 100vh;
+  padding-bottom: 50px;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.header-netflix {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 4%;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 100%);
+}
+
+.logo { color: #e50914; margin: 0; }
+
+.btn-favoritos {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.categoria-fila { padding: 20px 4%; }
+
+.titulo-seccion { font-size: 1.5rem; margin-bottom: 15px; }
+
+.grid-peliculas {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding: 10px 0;
+}
+
+/* DISEÑO DE CUADROS */
+.card {
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+}
+
+.cuadro-foto {
+  border: 2px solid #333;
+  height: 300px;
+  width: 100%;
+  background-color: #000;
+  overflow: hidden;
+}
+
+.cuadro-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Esto hace que la imagen no se vea estirada */
+  transition: transform 0.3s;
+}
+
+.card:hover .cuadro-foto img {
+  transform: scale(1.1);
+}
+
+.cuadro-accion {
+  border: 2px solid #333;
+  border-top: none;
+  padding: 10px;
+  background-color: #181818;
+  text-align: center;
+}
+
+.btn-ver {
+  background-color: white;
+  color: black;
+  border: none;
+  width: 100%;
+  padding: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 2px;
+}

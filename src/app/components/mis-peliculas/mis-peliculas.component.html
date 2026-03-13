@@ -1,0 +1,21 @@
+<div class="contenedor-favoritos">
+  <h1>Mis Películas Guardadas</h1>
+  
+  <div class="header-acciones">
+    <button routerLink="/" class="btn-inicio">Volver al Catálogo</button>
+    <button (click)="borrarLista()" class="btn-borrar" *ngIf="peliculasGuardadas.length > 0">Vaciar Lista</button>
+  </div>
+
+  <div class="grid-favoritos">
+    <p *ngIf="peliculasGuardadas.length === 0">Aún no has guardado ninguna película.</p>
+
+    <div class="card-peli" *ngFor="let p of peliculasGuardadas">
+      <div class="cuadro-foto">
+        <img [src]="p.img" alt="poster">
+      </div>
+      <div class="cuadro-titulo">
+        <p>{{ p.titulo }}</p>
+      </div>
+    </div>
+  </div>
+</div>
